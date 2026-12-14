@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:21384A,50:396685,100:79ADAD&height=210&section=header&text=sessionQuiz&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=C%23%20%26%20.NET%2010%20Progressive%20Console%20Exercises&descAlignY=59&descSize=17&animation=fadeIn" width="100%" alt="sessionQuiz Header Banner" />
+<img src="assets/banner.svg" width="100%" alt="sessionQuiz Header Banner" />
 
 <br />
 
@@ -154,4 +154,4 @@ Mobile & Full-Stack Developer · Alexandria, Egypt
 ---
 
 <!-- Footer Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:79ADAD,50:396685,100:21384A&height=120&section=footer" width="100%" alt="sessionQuiz Footer Banner" />
+<img src="assets/footer.svg" width="100%" alt="sessionQuiz Footer Banner" />
